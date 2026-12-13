@@ -1,9 +1,9 @@
 {
-  "last_update": "2026-12-12 21:16:15",
-  "danger_index": 52.110984802246094,
-  "prev_danger_index": 52.226837158203125,
+  "last_update": "2026-12-13 20:37:51",
+  "danger_index": 51.7951545715332,
+  "prev_danger_index": 52.110984802246094,
   "danger_status": "\ud83d\udfe1 \u041d\u0430\u043f\u0440\u044f\u0436\u0451\u043d\u043d\u043e",
-  "weighted_change": 0.04221969604492187,
+  "weighted_change": 0.035903091430664065,
   "changes": {
     "gold": 0.012025413321949584,
     "brent": 0.0,
